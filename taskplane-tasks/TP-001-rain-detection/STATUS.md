@@ -29,10 +29,10 @@
 ---
 
 ### Step 2: Verification
-**Status:** ⬜ Not Started
+**Status:** ✅ Complete
 
-- [ ] Run `python3 rain_detection.py` and confirm it prints without errors
-- [ ] Confirm `is_raining()` returns a `bool`
+- [x] Run `python3 rain_detection.py` and confirm it prints without errors
+- [x] Confirm `is_raining()` returns a `bool`
 
 ---
 
