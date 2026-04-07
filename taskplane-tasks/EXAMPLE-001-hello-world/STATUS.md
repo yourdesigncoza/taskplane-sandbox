@@ -61,6 +61,8 @@
 | 2026-04-07 | Task staged | PROMPT.md and STATUS.md created |
 | 2026-04-07 11:24 | Task started | Runtime V2 lane-runner execution |
 | 2026-04-07 11:24 | Step 0 started | Preflight |
+| 2026-04-07 11:26 | Worker iter 1 | done in 106s, tools: 22 |
+| 2026-04-07 11:26 | Task complete | .DONE created |
 
 ---
 
