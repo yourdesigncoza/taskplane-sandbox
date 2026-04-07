@@ -1,25 +1,25 @@
 # EXAMPLE-001: Hello World — Status
 
-**Current Step:** Not Started
-**Status:** 🔵 Ready for Execution
+**Current Step:** Step 1: Create Hello File
+**Status:** 🟡 In Progress
 **Last Updated:** 2026-04-07
 **Review Level:** 0
 **Review Counter:** 0
-**Iteration:** 0
+**Iteration:** 1
 **Size:** S
 
 ---
 
 ### Step 0: Preflight
-**Status:** ⬜ Not Started
+**Status:** ✅ Complete
 
-- [ ] Verify PROMPT.md is readable
-- [ ] Verify STATUS.md exists
+- [x] Verify PROMPT.md is readable
+- [x] Verify STATUS.md exists
 
 ---
 
 ### Step 1: Create Hello File
-**Status:** ⬜ Not Started
+**Status:** 🟨 In Progress
 
 - [ ] Create `hello-taskplane.md` in project root
 - [ ] Add title, date, and task ID (EXAMPLE-001)
@@ -59,6 +59,8 @@
 | Timestamp | Action | Outcome |
 |-----------|--------|---------|
 | 2026-04-07 | Task staged | PROMPT.md and STATUS.md created |
+| 2026-04-07 11:24 | Task started | Runtime V2 lane-runner execution |
+| 2026-04-07 11:24 | Step 0 started | Preflight |
 
 ---
 
